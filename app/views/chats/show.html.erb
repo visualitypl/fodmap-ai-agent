@@ -1,0 +1,77 @@
+<% content_for :title, "Chat" %>
+<% content_for :head do %>
+  <style>
+    html, body { background: #0f1115; color: #e6e6e6; margin: 0; }
+    body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; }
+    a { color: #6ab7ff; }
+    code { background: #1b1f27; padding: 0.1rem 0.35rem; border-radius: 4px; }
+
+    .chat-message { margin-bottom: 0.75rem; }
+    .chat-message__plain { color: #e6e6e6; white-space: pre-wrap; }
+    .markdown-body { color: #e6e6e6; overflow-wrap: anywhere; }
+    .markdown-body > :first-child { margin-top: 0; }
+    .markdown-body > :last-child { margin-bottom: 0; }
+    .markdown-body p,
+    .markdown-body ul,
+    .markdown-body ol,
+    .markdown-body blockquote,
+    .markdown-body pre { margin: 0.45rem 0; }
+    .markdown-body ul,
+    .markdown-body ol { padding-left: 1.35rem; }
+    .markdown-body li + li { margin-top: 0.2rem; }
+    .markdown-body pre {
+      background: #1b1f27;
+      border: 1px solid #2a2f3a;
+      border-radius: 6px;
+      overflow-x: auto;
+      padding: 0.75rem;
+    }
+    .markdown-body pre code {
+      background: transparent;
+      border-radius: 0;
+      padding: 0;
+      white-space: pre;
+    }
+    .markdown-body blockquote {
+      border-left: 3px solid #3a4150;
+      color: #b6bece;
+      padding-left: 0.75rem;
+    }
+
+    .typing { display: inline-flex; gap: 4px; padding: 6px 2px; vertical-align: middle; }
+    .typing span {
+      width: 6px; height: 6px; border-radius: 50%; background: #6ab7ff;
+      animation: typing-bounce 1.2s infinite ease-in-out both;
+    }
+    .typing span:nth-child(1) { animation-delay: -0.32s; }
+    .typing span:nth-child(2) { animation-delay: -0.16s; }
+    @keyframes typing-bounce {
+      0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+      40%           { transform: scale(1);   opacity: 1; }
+    }
+  </style>
+<% end %>
+
+<%= turbo_stream_from "chat:#{@chat_id}" %>
+
+<div style="max-width: 720px; margin: 2rem auto; padding: 0 1rem;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline;">
+    <h1 style="margin: 0;">AI Chat</h1>
+    <%= button_to "Reset", reset_chat_path, method: :delete,
+          form: { style: "margin:0;", data: { turbo: false } },
+          style: "background:#2a2f3a; color:#e6e6e6; border:1px solid #3a4150; padding:0.4rem 0.9rem; border-radius:6px; cursor:pointer;" %>
+  </div>
+  <p style="color:#8a93a6; font-size: 0.9rem;">This chat is for demonstration purposes only. Not medical advice.</p>
+
+  <div id="messages" style="border: 1px solid #2a2f3a; border-radius: 8px; padding: 1rem; min-height: 300px; margin-bottom: 1rem; background: #161a22;">
+    <% if @messages.empty? %>
+      <%= render "starter_prompts" %>
+    <% end %>
+
+    <% @messages.each_with_index do |m, i| %>
+      <%= render "message", role: m["role"], content: m["content"], dom_id: "msg-seed-#{i}" %>
+    <% end %>
+  </div>
+
+  <%= render "form" %>
+</div>

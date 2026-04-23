@@ -6,6 +6,12 @@ gem "rails", "~> 8.1.3"
 gem "propshaft"
 # Use postgresql as the database for Active Record
 gem "pg", "~> 1.1"
+# pgvector adapter so ActiveRecord can serialize the `vector` type
+gem "pgvector"
+# Ergonomic nearest-neighbors scopes backed by pgvector
+gem "neighbor"
+# csv is no longer a default gem in Ruby 3.4+; we need it for the FODMAP import
+gem "csv"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
@@ -39,6 +45,8 @@ gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 gem "image_processing", "~> 1.2"
+gem "commonmarker"
+gem "dotenv-rails"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
@@ -56,6 +64,7 @@ end
 
 group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
+  gem 'pry-byebug'
   gem "web-console"
 end
 

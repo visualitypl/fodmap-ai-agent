@@ -35,4 +35,6 @@
 .DS_Store
 .claude
 .github
-.kamal
+plans/
+/.env
+!/.env.sample

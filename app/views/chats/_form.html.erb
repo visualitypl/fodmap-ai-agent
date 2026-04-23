@@ -1,0 +1,8 @@
+<%= form_with url: chat_message_path, method: :post, id: "chat-form" do |f| %>
+  <div style="display: flex; gap: 0.5rem;">
+    <%= f.text_field :message, autofocus: true, placeholder: "Type a message…", autocomplete: "off",
+          style: "flex:1; padding: 0.6rem; border: 1px solid #2a2f3a; border-radius: 6px; background:#0f1115; color:#e6e6e6; outline:none;" %>
+    <%= f.submit "Send",
+          style: "padding: 0.6rem 1.2rem; border-radius: 6px; border: 0; background: #2563eb; color: white; cursor: pointer; font-weight: 600;" %>
+  </div>
+<% end %>

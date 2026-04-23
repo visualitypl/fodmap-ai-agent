@@ -90,6 +90,7 @@ production:
     database: fodmap_ai_agent_production
     username: fodmap_ai_agent
     password: <%= ENV["FODMAP_AI_AGENT_DATABASE_PASSWORD"] %>
+    host: <%= ENV["DATABASE_HOST"] %>
   cache:
     <<: *primary_production
     database: fodmap_ai_agent_production_cache

@@ -1,0 +1,14 @@
+<div id="<%= dom_id %>" class="chat-message">
+  <strong style="color: <%= role == 'user' ? '#4ade80' : '#6ab7ff' %>;">
+    <%= role.capitalize %>:
+  </strong>
+  <% if role == "assistant" && content.to_s.empty? %>
+    <div class="typing" aria-label="Assistant is typing">
+      <span></span><span></span><span></span>
+    </div>
+  <% elsif role == "assistant" %>
+    <div class="markdown-body"><%= Chat::MarkdownRenderer.call(content) %></div>
+  <% else %>
+    <div class="chat-message__plain"><%= content %></div>
+  <% end %>
+</div>

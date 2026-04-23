@@ -1,0 +1,51 @@
+Category,Food items,Mean intake of food item g/day,Fructose (g/100g),Glucose (g/100 g),Fructose in excess of glucose (g/100 g),Fructan (g/100g),Lactose (g/100g),GOS (g/100 g),Polyol (g/100 g),Total FODMAP content (g/100 g),Analytical method,Comments
+Fructose,Orange juice,94,2.8 (1),3.4 (1),0,0,0,0,0,0,GC,
+Fructose,Potato,38,0.4 (2),0.4 (2),0,0,0,0,0,0,GC,
+Fructose,Banana,35,"2.6 (3, 4)",4.4 (4),0,0.5 (5),0,0,0,0.5,"Enzymes, HPLC with ELSD, ion Chromatographic",Mean value ripe and firm
+Fructose,Cola drinks,33,3.4 (6),3.5 (6),0,0,0,0,0,0,,McCance & Widdowson's The composition of foods. 1994
+Fructose,Tomato,27,1.4 (2),1.4 (2),0,0.09 (4),0,0,0,0.09,"GC, HPLC with ELSD","Fructose, mean value of cherry tomato, tomato cultivated in mars, tomatoes cultivated in august. Fructan, mean of common and Roma tomatoes."
+Fructose,Apple,25,"4.56 (3, 4)","1.24 (3, 4)",3.32,0.01 (5),0,0,0.77 (4),4.10,Enzymatic analyses and HPLC and ELSD,
+Fructose,Cordial fruit drink red,20,0.8 (6),0.7 (6),0.1,0,0,0,0,0.1,,
+Fructose,Cucumber,18,0.8 (2),2.33,0,0,0,0,0,0,GC,
+Fructose,Soft drink non-carbonized,17,0.4 (6),0.3 (6),0.1,0,0,0,0,0.1,,Fructose value counted by raw material and recipe by THL
+Fructose,Whole grain ryebread 7 % fiber (Kornelle),15,1.22 (2),0.94 (2),0.28,1 (7),0,0.33 (8),0.16 (8),1.87,"GC, Enzymatic, HPLC","Fructan, mean of bread types M to T in ref. 7"
+Fructan,Banana,35,"2.6 (3, 4)",4.4 (4),0,0.5 (5),0,0,0,0.5,"Enzymes, HPLC with ELSD, ion chromatographic",Mean value ripe and firm
+Fructan,Wheat pasta,29,0.01 (2),0,0,0.34 (8),0,0,0,0.34,Enzymatic,
+Fructan,Tomato,27,1.4 (2),1.4 (2),0,0.09 (4),0,0,0,0.09,"GC, HPLC with ELSD",Mean value of common and Roma tomatoes.
+Fructan,Whole grain rye bread 7 % fiber (Kornelle),15,1.22 (2),0.94 (2),0.28,1 (7),0,0.33 (8),0.16 (8),1.87,"Enzymatic, HPLC","Fructan, mean of bread types M to T in ref. 7"
+Fructan,Orange,14,"2.29 (3, 4)",3.28,0,0.03 (5),0,0,0,0.03,Ion Chromatography,
+Fructan,Onion,11,1 (2),1.95 (2),0,6.3 (10),0,0,0,6.3,"GC, enzymatic",Onion bulb. that is most common used in Sweden
+Fructan,Pizza Capricciosa,8,1.03,0.93,0.1,0.33,0,0,0.29,0.72,,Calculated by recipe from National Swedish Food Agency
+Fructan,Lasagna,8,0.05,0.1,0,0.28,2.1,0,0,2.38,,Calculated by recipe from National Swedish Food Agency
+Fructan,Whole grain rye bread 9 % (Rallarhalvor),8,1.22 (2),0.94 (2),0.28,1.14 (9),0,0.33 (8),0.16 (8),1.91,"GC, enzymatic, HPLC with ELSD",
+Fructan,Clementine,7,"2.29 (3, 4)",3.28,0,0.03 (5),0,0,0,0.03,Ion Chromatography,Values for orange
+Lactose,Medium fat milk 1.5 %,90,0,0,0,0,4.9 (10),0,0,4.9,Chromatographic,
+Lactose,Sour milk fat 3%,34,0,0,0,0,3.8 (10),0,0,3.8,Chromatographic,
+Lactose,Milk fat 3%,23,0,0,0,0,4.9 (10),0,0,4.9,Chromatographic,
+Lactose,Skim milk fat 0.5% Enriched with vitamin A and D.,17,0,0,0,0,5 (10),0,0,5,Chromatographic,
+Lactose,Plain yoghurt fat 3%,15,0,0,0,0,2.7 (10),0,0,2.7,Chromatographic,
+Lactose,Fruit yoghurt 2 %,11,1.1 (2),1.2 (2),0,0,4.1 (10),0,0,4.1,"GC, Chromatographic",
+Lactose,Medium fat sour milk 1.5%,11,0,0,0,0,3.8 (10),0,0,3.8,Chromatographic,
+Lactose,Low fat fruit yoghurt 0.5 %,9,1.1 (2),1.2 (2),0,0,2.2 (10),0,0,2.2,"GC, Chromatographic",
+Lactose,Lasagna,8,0.05,0.1,0,0.28,2.1,0,0,2.38,,Calculated by recipe from SNFA
+Lactose,Mashed potatoes homemade,7,0.13,0.18,0,0,1.14,0,0,1.14,,Calculated by recipe from SFNA
+GOS,Whole grain rye bread 7 % fiber (Kornelle),15,1.22 (2),0.94 (2),0.28,1.14 (9),0,0.33 (8),0.16 (8),1.91,"GC, Enzymatic and HPLC with ELSD",
+GOS,Onions,11,1.38 (2),1.95 (2),0,6.3 (3),0,0,0,6.3,"GC, enzymatic",
+GOS,Whole grain rye bread 9% fiber (Rallarhalvor),5,1.22 (2),0.94 (2),0.28,1.14 (9),0,0.33 (8),0.16 (8),1.91,"GC, enzymatic and HPLC with ELSD",
+GOS,Pancakes homemade,5,0,0,0,0.51,2.4,0,0,2.91,,Calculated by recipe from SNFA
+GOS,White bread fiber 5 %,5,0.27 (2),0,0.27,1.02 (11),0,0.2 (8),0,1.49,"GC, enzymatic HPLC with ELSD",
+GOS,"Whole grain rye bread 6% fiber (Lingongrova, Skördeglädje, Gott gräddat)",4,4.44 (2),3.42 (2),1.02,1 (7),0,0.33 (8),0.16 (8),2.61,Enzymatic and HPLC,"Fructan, mean of bread types M to T in ref. 7"
+GOS,Hamburger bread,4,0.27 (2),0,0.27,1.02 (11),0,0.2 (8),0,1.49,,
+GOS,Whole meal white bread baguette sourdough 4.4% fiber. Bake off.,4,0.27 (2),0,0.27,"0.79 (8, 11)",0,0.57 (8),0,1.63,"GC, enzymatic and HPLC with ELSD","Mean of bread whole meal sliced, pitta whole meal ref. 11 and wheat whole meal and wheat whole grain from ref. 8"
+GOS,Wheat whole meal bread 6% fiber,4,0.27 (2),0,0.27,"0.79 (8, 11)",0,0.57 (8),0,1.63,"GC, enzymatic and HPLC with ELSD","Mean of bread whole meal sliced, pitta whole meal ref. 11 and wheat whole meal and wheat whole grain from ref. 8"
+GOS,Yellow split pea soup,4,0.04,,,0.73,0,0.73,0,0.73,,Calculated by recipe from SNFA
+Polyols,Apple,25,"4.56 (3, 4))",1.24 (4),3.32,0.01 (5),0,0,0.77 (4),4.1,Enzymatic and HPLC with ELSD,"Five types of apples, peeled and unpeeled"
+Polyols,Whole grain rye bread fiber 7 % (Kornelle),15,1.22 (2),0.94 (2),0.28,1 (7),0,0.33 (8),0.16 (8),1.87,Enzymatic and HPLC,"Fructan, mean of bread types M to T in ref. 7"
+Polyols,Pear,10,"6.36 (3, 4)",2.73 (4),3.63,0,0,0,4.1 (4),7.73,Enzymatic and HPLC with ELSD,"Two types of pear, mean ripe and firm"
+Polyols,Pizza Capricciosa,8,1.03,0.93,0.1,0.33,0,0,0.29,0.72,,Calculated by recipe from SNFA
+Polyols,Whole grain rye bread 9 % (Rallarhalvor),8,1.22 (2),0.94 (2),0.28,1.14 (9),0,0.33 (8),0.16 (8),1.91,"GC, enzymatic and HPLC with ELSD",
+Polyols,"Bell peppers yellow, green, red",7,2.8 (4),4.33 (4),0,0,0,0,0.37 (4),0.37,Enzymatic and HPLC with ELSD,
+Polyols,Avocado,6,0.15(4),0.69 (4),0,0,0,0,0.65 (4),0.65,HPLC with ELSD,
+Polyols,Corn. canned without juice,5,0.18 (4),0.79 (4),0,0,0,0,0.45 (4),0.45,HPLC with ELSD,
+Polyols,Whole grain rye bread fiber 6 % (Lingongrova),4,4.44 (2),3.42 (2),1.02,1 (7),0,0.33 (8),0.16 (8),2.61,"GC, enzymatic and HPLC with ELSD","Fructan, mean of bread types M to T in ref. 7"
+Polyols,Nectarines,4,0.62 (4),1.49 (4),0,0.59 (4),0,,1.01 (4),1.6,HPLC with ELSD,

@@ -1,0 +1,25 @@
+<div id="starter-prompts" class="starter-prompts" aria-label="Starter prompts">
+  <%= button_to "What is FODMAP?",
+        chat_message_path,
+        method: :post,
+        params: { message: "What is FODMAP?" },
+        class: "starter-prompt" %>
+
+  <%= button_to "Is banana, milk and honey low FODMAP?",
+        chat_message_path,
+        method: :post,
+        params: { message: "Is banana, milk and honey low FODMAP?" },
+        class: "starter-prompt" %>
+
+  <%= button_to "Check these ingredients: garlic powder, onion, tomato paste",
+        chat_message_path,
+        method: :post,
+        params: { message: "Check these ingredients: garlic powder, onion, tomato paste" },
+        class: "starter-prompt" %>
+
+  <%= button_to "I ate pasta with mushrooms, cream, and parmesan",
+        chat_message_path,
+        method: :post,
+        params: { message: "I ate pasta with mushrooms, cream, and parmesan" },
+        class: "starter-prompt" %>
+</div>

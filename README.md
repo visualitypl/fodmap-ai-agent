@@ -1,24 +1,21 @@
-# README
+# Setup
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+![AI Chat](public/ai-agent.png)
 
-Things you may want to cover:
+[LM Studio](https://lmstudio.ai/) - for Docker setup inside server settings turn on "Serve on Local Network"
 
-* Ruby version
+## Credentials
+```sh
+cp .env.sample .env
+rm config/credentials.yml.enc
+bin/rails credentials:edit
+echo "RAILS_MASTER_KEY=$(cat config/master.key)" >> .env
+```
 
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+## Docker compose
+```sh
+docker compose build
+docker compose up -d
+docker compose exec web bin/rails db:migrate
+docker compose exec web bin/rails fodmap:embed
+```
